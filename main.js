@@ -23,7 +23,6 @@ function no() {
     document.getElementById("no-btn").textContent = message[count];
   }
   count++;
-  console.log(count);
 }
 
 function yes() {
